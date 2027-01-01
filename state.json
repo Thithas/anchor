@@ -12,11 +12,11 @@
     "ETH": 1790764200000,
     "SOL": 1790764200000
   },
-  "day": "2026-12-31",
+  "day": "2027-01-01",
   "day_start_equity": 0.0,
   "entries_today": 0,
   "paused": false,
   "equity": 0.0,
-  "last_beat": 1798746224.1945946,
+  "last_beat": 1798760653.5256712,
   "waiting": true
 }
